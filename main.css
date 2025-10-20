@@ -1,0 +1,168 @@
+/* Базовые настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+}
+
+/* Контейнер */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Шапка */
+.header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.subtitle {
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* Основной контент */
+.main {
+    padding: 2rem 0;
+}
+
+/* Разделы */
+section {
+    margin-bottom: 3rem;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    background: #667eea;
+    color: white;
+    padding: 1rem 1.5rem;
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+/* Обо мне */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+.about-content img {
+    border-radius: 50%;
+    box-shadow: 0 8px 16px rgba(102, 126, 234, 0.2);
+    max-width: 100%;
+}
+
+/* Навыки */
+.skills-list {
+    list-style: none;
+    padding: 1.5rem;
+}
+
+.skills-list li {
+    background: #f0f4ff;
+    margin: 0.5rem 0;
+    padding: 1rem;
+    border-left: 4px solid #667eea;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.skills-list li:hover {
+    background: #e6eeff;
+}
+
+/* Контакты */
+.contact-list {
+    list-style: none;
+    padding: 1.5rem;
+}
+
+.contact-list li {
+    margin: 1rem 0;
+}
+
+.contact-list a {
+    text-decoration: none;
+    color: #667eea;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.contact-list a:hover {
+    color: #764ba2;
+    transform: translateX(5px);
+}
+
+.icon {
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+/* Подвал */
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 3rem;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-content img {
+        margin: 0 auto;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 2rem;
+    }
+
+    section {
+        margin-bottom: 2rem;
+    }
+}
